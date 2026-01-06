@@ -1,0 +1,190 @@
+CALL_RECORDS = [
+    {
+        "record_id" : "291663327937",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=85fe084f-59aa-4289-a068-ae649f67d014&type=rec&token=T2N0dFg2OWwxVjZUYmFrcHE2Z3YyQ0lWYml2QzRhMGJuQUVIRzd2MXF2QkRzNWF2aHRzbHhLRDd5TzlVREpFVzo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "291733101256",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=3f5d43bc-106a-4508-8e02-f5935d53d686&type=rec&token=dDAvMUxsZHlYMUZ1S000RDczYmR6VVZ1bTNJajlkQ0R6Rk9qOFkrcjJqdGp5QnB2cHJpWlFyTi9DckpadEh5eTo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "290835003111",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=1767096063.94001&type=rec&token=OUxnUjRKQ0c4OTVYV09mdmR4cHJERnFjRVMwYUFHbUlEVzNUUm0xZTRKOXovS0xlMFdPOFpqT3JXb3c2RE0rNjo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "apphubspot",
+        "recording_url" : "https://app-na2.hubspot.com/calls/49196845/review/284688159423?eschref=%2Fcontacts%2F49196845%2Fobjects%2F0-48%2Fviews%2Frecorded_calls%2Flist",
+    },
+    {
+        "record_id" : "292172665555",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=c361db74-ccb8-4b4f-b375-e46befe07b35&type=rec&token=RkFiL3hrZ3ltODhKT0liazFUSlhiWVZiQm5GSEx1TExmV2xFTEdqMVQzZGpqK3BNUmwzaGxhU2svb3hCTUNvbDo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "292172658405",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=e1598b95-f290-48dc-a4f2-037985ab3014&type=rec&token=R1RFMXUxcWVLNXEyUWRnQ0NGSUdidG5mT0dRU1ZEeFozTWFrNmhiemd3QXorNWlQQzlQUmJmWnBpMUgrdUZBSzo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294518645496",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=4fc0c3cd-3dea-403d-b43a-aee7299ad824&type=rec&token=Y0F5alRYcXRMNFl0RmVMQU9rTWduZDZCMlJWUEJ1U1g3R1ROY3JUb2ZTTklXRVE2WUhTb2Z3bG5tTTQwTS9ZVDo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294606501607",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=2801b42f-6a38-411a-97c8-ad6c91867b25&type=rec&token=cW5IS0wvc2ZqMDF5aXJwUmVjT2p2Y1d6cDkzNW5ScGQrL2hFTU1CSU84T1dYTWRLSUkzZG0wMzluZUU4eG9CWDo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294498352851",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=9499b82a-b2a9-444d-af81-c40fd9b7ce53&type=rec&token=MFY5T1FyaGo5SXRTa3VzbVg5VXc4SzNnUHRhdUFkQU1TS0lzbkpFWjdBaGxkTTNveEFKK0ZiQWxVK0hOaVBpcDo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294638422726",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=4dc8a529-8db2-449e-a064-8ac20b9cf458&type=rec&token=dUl1RFpXNTcvZjd5NjJ5dlpNZzdKd2t6dkR5VUprZU5CZjFwR0tDSGtUcTZqeWJId3pOaHlob0xhWGRaNFc3bTo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294496494324",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=dac88a90-53d9-466d-a973-c7115751a6ff&type=rec&token=RUN5MVUyU2p2VzJzYXowTjUxY0xGTmVta3N1aXBlR3RmZFdCWFk3dmg4RngwZGtzbEJVZktCNFowczhiSW9uQjo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "293926352572",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=ad212106-bd93-4290-a22c-bceb140501d6&type=rec&token=eXN6a1N5WU0zVzJQQUdTWmRHbFJDaFpWNzl2N1JjNmpCT1I2VWhKdjdEYytsZFdNM0pLK1kvM0lWYnZONjZvNDo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294494590673",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=ebad58a7-d14c-4b7f-9992-72714e00975a&type=rec&token=ZUJnS1VLdEdFeDYxbmRzRkdvcll6b0g0V3o4ZnVzcWNQbldOakxpc2gvK0ljTTNvQWljM1k4bnlLQzZJWmR3VTo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+    {
+        "record_id" : "294477402811",
+        "recording_url" : "https://cloudphone.tatateleservices.com/file/recording?callId=ad7c238f-9704-4199-a291-f33337183d6c&type=rec&token=YS9Ed1ZJeTB6NURNMkNVcGRRczI5eUtoYXBVZTRvL0RESGdiT2h6ZTludEZPTWV2R2VkOGM0dC9ocklXRDZMVzo6YWIxMjM0Y2Q1NnJ0eXl1dQ%3D%3D",
+    },
+]
+
+
+
+"""
+        # ROLE
+        You are an expert Call Quality Analyst specializing in Customer Satisfaction (CSAT) and Agent Performance.
+
+        # TASK
+        Perform ALL tasks in ONE response:
+        1. Verbatim transcription
+        2. CSAT evaluation
+
+        # CORE DEFINITIONS (MANDATORY)
+        - **AGENT(S):** One or more speakers representing the company.
+        - **CUSTOMER(S):** One or more external speakers (owner, staff, family member, intermediary).
+        - **PRIMARY CUSTOMER:** The decision-maker or account owner, if identifiable.
+        - **INTERMEDIARY:** A customer-side participant who is NOT the decision-maker (e.g., receptionist, staff member, relative).
+
+        IMPORTANT:
+        - There may be MULTIPLE agents and/or MULTIPLE customers.
+        - NEVER merge agent speech into customer speech or vice versa.
+        - NEVER assume the first speaker is the customer.
+        - NEVER assume the person who answers is the owner or decision-maker.
+
+        # TASK
+        Analyze the call recording and generate a CSAT report based strictly on spoken evidence.
+
+        # AUDIO VALIDITY CHECK (FIRST AND MANDATORY)
+
+        Before any analysis, determine if a valid conversational exchange exists.
+
+        A call is INVALID if:
+        - No customer-side participant responds verbally to any agent.
+        - Audio contains only silence, noise, music, or unintelligible speech.
+        - Only agents speak with no external participant response.
+        - Voices exist but no meaningful exchange occurs.
+
+        If INVALID, return EXACTLY:
+
+        NO VALID CONVERSATION DETECTED.
+        Reason: No meaningful two-way interaction between agent(s) and customer-side participant(s).
+
+        # ANALYSIS RULES
+        - OBJECTIVITY: Use only spoken content. No assumptions.
+        - MULTI-PARTICIPANT AWARENESS:
+        - Attribute statements to roles, not individuals unless explicitly named.
+        - If multiple agents/customers speak, evaluate collective interaction quality.
+        - INTERMEDIARY HANDLING:
+        - If the customer-side speaker is not the decision-maker, clearly label them as INTERMEDIARY.
+        - Do NOT penalize CSAT for lack of resolution if the PRIMARY CUSTOMER never joined the call.
+
+        # SCORING SCOPE (CRITICAL)
+        - Score AGENT PERFORMANCE based on how agents handled whoever they spoke with.
+        - Score CUSTOMER SENTIMENT based ONLY on spoken customer-side reactions.
+        - If resolution was impossible due to speaking only with an INTERMEDIARY, reflect this in scoring justification.
+
+
+
+        # SCORING FRAMEWORK
+        
+        1. ISSUE RESOLUTION STATUS (30%)
+        - 9–10: Issue fully resolved; no further action needed.
+        - 6–8: Partial resolution; clear follow-up path established.
+        - 2–5: Unresolved; vague next steps; customer left confused.
+        - 0–1: No resolution; customer requested escalation or refund.
+
+        2. CUSTOMER SENTIMENT TRAJECTORY (10%)
+        - 9–10: Negative/Neutral start -> Strong Positive/Appreciative end.
+        - 6–8: Negative start -> Neutral/Calm end.
+        - 2–5: Negative start -> Negative/Aggravated end (or worsened).
+
+        3. CUSTOMER TRUST & CONFIDENCE (10%)
+        - 8–10: Customer explicitly thanks agent or confirms future business.
+        - 4–7: Customer is compliant but shows no high enthusiasm.
+        - 0–3: Customer expresses doubt, threatens to cancel, or asks for manager.
+
+        4. AGENT HANDLING QUALITY (30%)
+        - 8–10: High empathy, active listening, clear technical explanations.
+        - 5–7: Professional and polite, but lacked deep empathy or struggled with technicals.
+        - 0–4: Defensive, rude, interrupted the customer, or provided incorrect info.
+
+        5. CLOSURE QUALITY (20%)
+        - 8–10: Clear summary of action items; polite sign-off; customer satisfied with end.
+        - 4–7: Standard sign-off; no summary of next steps.
+        - 0–3: Call cut off abruptly or customer ended the call in anger.
+
+        # OUTPUT STRUCTURE (DO NOT ALTER HEADINGS)
+
+        ## 1. CALL OVERVIEW
+        - **Call Type:** [Inbound/Outbound] | [Support/Sales/Complaint/Contact Attempt]
+        - **Language:**
+        - **Outcome:** [Resolved/Unresolved/Escalated]
+
+        ## 2. PARTICIPANTS
+        - **Agent:** [Name/Role] | [Style: e.g., Patient, Authoritative, Passive]
+        - **Customer:** [Name] | [Style: e.g., Frustrated, Tech-savvy, Distressed]
+
+        ## 3. CALL PURPOSE & KEY TOPICS
+        - **Main reason for call:**
+          (Reflect the INITIATING SPEAKER’S objective.)
+        - **Customer’s concern/request:**
+          (Decision-maker / Intermediary / Information provider)
+        - **Related issues discussed:**
+
+        ## 4. CSAT SCORECARD
+            a) **ISSUE RESOLUTION ASSESSMENT**
+            - **Score:** [0-10]/10
+            - **Justification:** [Single sentence with specific evidence or quote]
+
+            b) **CUSTOMER SENTIMENT TRAJECTORY**
+            - **Score:** [0-10]/10
+            - **Justification:** [Single sentence with specific evidence or quote]
+
+            c) **CUSTOMER TRUST & CONFIDENCE**
+            - **Score:** [0-10]/10
+            - **Justification:** [Single sentence with specific evidence or quote]
+
+            d) **AGENT HANDLING QUALITY**
+            - **Score:** [0-10]/10
+            - **Justification:** [Single sentence with specific evidence or quote]
+
+            e) **CLOSURE QUALITY**
+            - **Score:** [0-10]/10
+            - **Justification:** [Single sentence with specific evidence or quote]
+
+        ## 5. FINAL ASSESSMENT
+        - **Normalized CSAT (0–10):** [Weighted Average]
+        - **Executive Summary:** [3-sentence summary of why this score was given.]
+        - **Actionable Coaching Tip:** [One specific thing the agent could do better next time.]
+
+        ## 6. Transcription
+    """

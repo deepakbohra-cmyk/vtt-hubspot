@@ -1,0 +1,39 @@
+## 1. CALL OVERVIEW
+- **Call Type:** Inbound | Support/Complaint
+- **Language:** Hindi
+- **Outcome:** Partially Resolved/Follow-up Scheduled
+
+## 2. PARTICIPANTS
+- **Agent:** Male | Patient, Authoritative, Transparent
+- **Customer:** Prince | Frustrated, Cautious, Analytical
+
+## 3. CALL PURPOSE & KEY TOPICS
+- **Main reason for call:** Follow-up on previous discussions regarding service plan, account management issues, and payment discrepancies.
+- **Customer’s concern/request:** Address past issues (price mismatch, account manager delays), ensure smooth continuation of service, and request a monthly payment option for the service plan.
+- **Related issues discussed:** Previous corrections, plan expiration, difficulties with account manager allocation, listing sheet delays, brand approval process, and the company's policy on monthly payments.
+
+## 4. CSAT SCORECARD
+    a) **ISSUE RESOLUTION ASSESSMENT**
+    - **Score:** 7/10
+    - **Justification:** The agent offered a plan extension and a follow-up call was scheduled, but the customer's primary request for monthly payments was not met, and a final decision on the plan was deferred (1:52:00 "मैं आपको ना एक से पहले पहले ही कॉल करता हूं").
+
+    b) **CUSTOMER SENTIMENT TRAJECTORY**
+    - **Score:** 7/10
+    - **Justification:** The customer's initial frustration regarding past issues and delays (1:41 "थोड़ा सा पहले से ध्यान देते तो हमारे पास तीन मंथ थे") transitioned to a neutral, albeit cautious, agreement to follow up (1:52:00 "मैं आपको ना एक से पहले पहले ही कॉल करता हूं").
+
+    c) **CUSTOMER TRUST & CONFIDENCE**
+    - **Score:** 6/10
+    - **Justification:** While the customer agreed to a follow-up, they expressed a desire to evaluate sales performance for a month before committing to a longer plan (10:09 "एक एक महीने कुछ देखूंगा कि सेल्स का कैसा काम हो रहा है कैसा नहीं फिर उसके बाद कंटिन्यू कर पाऊंगा"), indicating limited immediate confidence.
+
+    d) **AGENT HANDLING QUALITY**
+    - **Score:** 9/10
+    - **Justification:** The agent demonstrated active listening, provided clear and transparent explanations of company policies and team structure (5:49 "टू बी ऑनेस्ट सर सात लोग"), and offered a flexible solution while maintaining a professional demeanor.
+
+    e) **CLOSURE QUALITY**
+    - **Score:** 9/10
+    - **Justification:** The call concluded with a clear agreement on the next steps and a specific date for the customer to follow up (1:52:00 "मैं आपको ना एक से पहले पहले ही कॉल करता हूं"), ensuring a structured continuation of the discussion.
+
+## 5. FINAL ASSESSMENT
+- **Normalized CSAT (0–10):** 7.9
+- **Executive Summary:** The call involved a customer expressing frustration over past account management issues and a desire for monthly payment options. While the agent professionally explained company policies and offered a plan extension with an additional 15 days, the core request for monthly payments could not be accommodated, leading to a partial resolution. The customer's sentiment improved from frustrated to cautious, and a clear follow-up plan was established, reflecting the agent's strong handling quality.
+- **Actionable Coaching Tip:** The agent could proactively address the customer's underlying need for flexibility by exploring alternative solutions or highlighting the benefits of the existing long-term plan more persuasively, rather than solely stating policy limitations. 
